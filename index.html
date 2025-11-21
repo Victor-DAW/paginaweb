@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="Logo personal" class="logo">
+        <h1>Víctor Paños</h1>
+        <p class="frase">"Aprendiendo y creando cada día"</p>
+
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="sobre-mi">
+        <h2>¿Quién soy?</h2>
+        <p>
+            Hola, soy Víctor Paños, un estudiante de DAW apasionado del desarrollo web.
+            Me gusta aprender cosas nuevas y cumplir mis metas.
+        </p>
+        <img class="foto" src="Foto Personal.jpg">
+    </div>
+
+    <div id="proyectos">
+        <h2>Proyectos / Aficiones</h2>
+        <ul>
+            <li>Diseño de sitios web</li>
+            <li>La automoción</li>
+            <li>Creación de aplicaciones en Java</li>
+            <li>La electrónica</li>
+        </ul>
+    </div>
+
+    <div id="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>HTML y CSS</li>
+            <li>Bases de datos y Java</li>
+            <li>Resolución de problemas</li>
+            <li>Trabajo en equipo</li>
+        </ul>
+    </div>
+
+    <div id="contacto">
+        <h2>Contacto</h2>
+
+        <form>
+            <label>Nombre:
+                <br>
+                <input type="text" name="Nombre" required>     
+            </label>
+
+            <label>Correo electrónico:
+                <br>
+                <input type="text" name="Correo" required>     
+            </label>
+
+            <label>Mensaje:
+                <br>
+                <textarea rows="5" required></textarea>
+            </label>
+
+            <label>Tipo de consulta:</label>
+            <select name="Tipo_Consulta">
+                <option value="G">General</option>
+                <option value="T">Trabajo</option>
+                <option value="O">Otro</option>
+            </select>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>© 2025 Víctor Paños - Mi Porfolio</p>
+        <nav class="redes">
+            <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/&ved=2ahUKEwiy9Insj4ORAxWf2AIHHcctDNwQFnoECAwQAQ&usg=AOvVaw1cBeRoOpMhZ3-x5M1sA3Fm" target="_blank">Instagram</a>
+            <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwj0ob-pz4ORAxWD_3kEHRn-DK0YACICCAEQABoCd2Y&ae=2&co=1&ase=2&gclid=EAIaIQobChMI9KG_qc-DkQMVg_95BB0Z_gytEAAYASAAEgJTIfD_BwE&cce=2&category=acrcp_v1_71&sig=AOD64_2EY13zDazFH-I-kriVQNCRnScuzQ&q&nis=4&adurl&ved=2ahUKEwib6ripz4ORAxXVRfEDHQxRNH4Q0Qx6BAgLEAE" target="_blank">LinkedIn</a>
+            <a href="https://github.com/" target="_blank">GitHub</a>
+        </nav>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 30px 10px;
+}
+
+.logo {
+    width: 100px;
+    border-radius: 20%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    background-color:#DCDCDC;
+    color:black;
+}
+
+.foto{
+    border-radius: 50%;
+    border: 5px solid black;
+}
+div {
+    padding: 40px 20px;
+    margin: 20px 100px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #0000001a;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea, select {
+    padding: 8px;
+    width: 98%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+select {
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #555;
+}
+
+.redes a {
+    display: flex;
+    justify-content: right;
+    margin-right: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+
+}
+.redes{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    background-color: #222;
+    text-align: right;
+}
+.redes a:hover{
+    color: #0046FF;
+}
+
+footer {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 20px;
+}
+
